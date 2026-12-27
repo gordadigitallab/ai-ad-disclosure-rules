@@ -2,7 +2,7 @@
 
 A table of the rules that ask for a label when an ad or image contains AI-generated people or AI-changed products. It covers New York, Pennsylvania, California and the European Union, and every row links to the law.
 
-Laws last read on December 25, 2026. This is general information, not legal advice.
+Laws last read on December 25, 2026, and the EU guidelines on December 27, 2026. This is general information, not legal advice.
 
 | Place | Law | Applies from | Covers | Asks for |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ The California lines are close to the wording in the law. The others are our sug
 ## Open questions
 
 - **Still images in California.** The law describes the advertising medium as audio or audiovisual, so ask counsel whether a still image is covered.
-- **Invented models in the EU.** Whether an AI model who isn't a real person makes the image a deep fake depends on the image and its context.
+- **Invented models in the EU.** The European Commission's [guidelines of November 5, 2026](https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems) say the person in a deep fake doesn't have to be real. It's enough that they could plausibly exist, so a realistic AI model can count if people would wrongly take the image for authentic. The guidelines also give a product example: an AI image in an ad that misleads people about how the product looks. How they apply to one image still depends on that image.
 
 ## Check one ad
 
