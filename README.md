@@ -1,8 +1,8 @@
 # AI model disclosure rules for fashion ads
 
-Two tables. The first lists the rules that ask for a label when an ad or image contains AI-generated people or AI-changed products: New York, Pennsylvania, California and the European Union. The second shows how Google, Meta, Amazon, TikTok and Zalando handle an AI label: as a setting, on the picture, or inside the file. Every row links to the official page. After them comes our own test of what Shopify does to the mark inside the file.
+Two tables. The first lists the rules that ask for a label when an ad or image contains AI-generated people or AI-changed products: New York, Pennsylvania, California and the European Union. The second shows how Google, Meta, Amazon, TikTok and Zalando handle an AI label: as a setting, on the picture, or inside the file. Every row links to the official page. After them come our own tests of what Shopify and WooCommerce do to the mark inside the file.
 
-Everything was last read on December 27, 2026. This is general information, not legal advice.
+The rules were last read on December 27, 2026. This is general information, not legal advice.
 
 ## The laws
 
@@ -52,6 +52,21 @@ So crop and resize before you upload. For Amazon, use the original file and neve
 We didn't test apps that compress photos, uploads by CSV or from another program, drawing and AI backgrounds in the editor, or stores with older photos. [Users of Shopify's developer forum](https://community.shopify.dev/t/shopify-cdn-stripping-iptc-metadata-of-images/33886) have reported a lost IPTC tag since May 2026, so check your own store: run `exiftool -s -DigitalSourceType photo.jpg` on the file you uploaded and on the one saved from your live page.
 
 If Cloudflare Images resizes your photos, look at its `metadata` setting. By [Cloudflare's documentation](https://developers.cloudflare.com/images/optimization/features/#metadata) the default discards XMP metadata, and that's where the IPTC tag is stored. `metadata=keep` preserves it. We read this and didn't test it.
+
+## Does WooCommerce keep the AI tag?
+
+We tested it on December 28, 2026, in a clean shop: WordPress 7.2, WooCommerce 11.4.1, the GD image library, the default theme and no other plugins. Each tagged photo went in twice, because WordPress can make the smaller copies in the browser or on the server. Both gave the same result.
+
+| What we read after the upload | IPTC DigitalSourceType |
+|---|---|
+| Full-size file of a photo with no side over 2560 pixels | Kept. The file was identical to our upload, byte for byte |
+| The nine smaller copies of every photo, the ones shoppers see on the page | Gone from 72 of 72 |
+| Full-size file of a 3000 × 4000 photo, which WordPress replaces with a 2560-pixel copy | Gone |
+| Full-size file after a square crop in WordPress | Gone, and back after "Restore image" |
+
+So crop before you upload and keep the longest side at 2560 pixels or less. Google for WooCommerce, the plugin that sends products to Merchant Center, takes the full-size file. We read that in [its code](https://github.com/woocommerce/google-listings-and-ads/blob/trunk/src/Product/WCProductAdapter.php) and didn't send a product feed. Every row is in [woocommerce-test.csv](woocommerce-test.csv).
+
+We didn't test WebP, servers with the Imagick library, plugins that compress images, a CDN, other themes or imports. By [WordPress's own code](https://github.com/WordPress/wordpress-develop/blob/trunk/src/wp-includes/class-wp-image-editor-imagick.php), Imagick leaves IPTC and XMP data in the smaller copies it makes.
 
 ## Wording to start from
 

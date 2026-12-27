@@ -1,0 +1,86 @@
+uploaded_through,file,copy,size,iptc_tag_after
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,full file the shop uses,1728x2304,yes
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,medium,225x300,no
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,large,768x1024,no
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,thumbnail,150x150,no
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,medium_large,768x1024,no
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,1536x1536,1152x1536,no
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,2048x2048,1536x2048,no
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,woocommerce_thumbnail,300x300,no
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,woocommerce_single,600x800,no
+"server (async-upload.php, GD)",1728x2304 JPEG with the tag,woocommerce_gallery_thumbnail,100x100,no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,full file the shop uses,1920x2560 (-scaled),no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,"untouched original, not used by the shop",3000x4000,yes
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,medium,225x300,no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,large,768x1024,no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,thumbnail,150x150,no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,medium_large,768x1024,no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,1536x1536,1152x1536,no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,2048x2048,1536x2048,no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,woocommerce_thumbnail,300x300,no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,woocommerce_single,600x800,no
+"server (async-upload.php, GD)",3000x4000 JPEG with the tag,woocommerce_gallery_thumbnail,100x100,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,full file the shop uses,1728x2304,yes
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,medium,225x300,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,large,768x1024,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,thumbnail,150x150,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,medium_large,768x1024,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,1536x1536,1152x1536,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,2048x2048,1536x2048,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,woocommerce_thumbnail,300x300,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,woocommerce_single,600x800,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 JPEG with the tag,woocommerce_gallery_thumbnail,100x100,no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,full file the shop uses,1920x2560 (-scaled),no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,"untouched original, not used by the shop",3000x4000,yes
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,medium,225x300,no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,large,768x1024,no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,thumbnail,150x150,no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,medium_large,768x1024,no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,1536x1536,1152x1536,no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,2048x2048,1536x2048,no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,woocommerce_thumbnail,300x300,no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,woocommerce_single,600x800,no
+"browser (Media Library, WordPress 7.2 in Chrome)",3000x4000 JPEG with the tag,woocommerce_gallery_thumbnail,100x100,no
+server,1728x2304 JPEG with the tag,full file after a square crop in WordPress,1728x1728,no
+server,1728x2304 JPEG with the tag,full file after Restore image,1728x2304,yes
+server,1728x2304 JPEG without a tag (control),full file and 9 copies,,no
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run","full file the shop uses, identical to the upload byte for byte",1728x2304,yes
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run",medium,225x300,no
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run",large,768x1024,no
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run",thumbnail,150x150,no
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run",medium_large,768x1024,no
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run",1536x1536,1152x1536,no
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run",2048x2048,1536x2048,no
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run",woocommerce_thumbnail,300x300,no
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run",woocommerce_single,600x800,no
+"server (media_handle_sideload, GD)","1728x2304 JPEG with the tag, second run",woocommerce_gallery_thumbnail,100x100,no
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run","full file the shop uses, identical to the upload byte for byte",1728x2304,yes
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run",medium,225x300,no
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run",large,768x1024,no
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run",thumbnail,150x150,no
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run",medium_large,768x1024,no
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run",1536x1536,1152x1536,no
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run",2048x2048,1536x2048,no
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run",woocommerce_thumbnail,300x300,no
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run",woocommerce_single,600x800,no
+"browser (Media Library, WordPress 7.2 in Chrome)","1728x2304 JPEG with the tag, second run",woocommerce_gallery_thumbnail,100x100,no
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,"full file the shop uses, identical to the upload byte for byte",1728x2304,yes
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,medium,225x300,no
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,large,768x1024,no
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,thumbnail,150x150,no
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,medium_large,768x1024,no
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,1536x1536,1152x1536,no
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,2048x2048,1536x2048,no
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,woocommerce_thumbnail,300x300,no
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,woocommerce_single,600x800,no
+"server (media_handle_sideload, GD)",1728x2304 PNG with the tag,woocommerce_gallery_thumbnail,100x100,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,"full file the shop uses, identical to the upload byte for byte",1728x2304,yes
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,medium,225x300,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,large,768x1024,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,thumbnail,150x150,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,medium_large,768x1024,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,1536x1536,1152x1536,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,2048x2048,1536x2048,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,woocommerce_thumbnail,300x300,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,woocommerce_single,600x800,no
+"browser (Media Library, WordPress 7.2 in Chrome)",1728x2304 PNG with the tag,woocommerce_gallery_thumbnail,100x100,no
