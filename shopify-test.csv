@@ -1,0 +1,45 @@
+test,file,uploaded_through,edit_in_shopify,download,served_as,size,iptc_tag_before,iptc_tag_after,amazon_keyword_before,amazon_keyword_after,c2pa_before,c2pa_after
+upload,ai-tag-test-jpeg.jpg,Content > Files,,"as uploaded, plain request",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-jpeg.jpg,Content > Files,,"as uploaded, browser request",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-jpeg.jpg,Content > Files,,"width=1200, plain request",image/jpeg,1200x1607,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-jpeg.jpg,Content > Files,,"width=1200, browser request",image/avif,1200x1607,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-png.png,Content > Files,,"as uploaded, plain request",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-png.png,Content > Files,,"as uploaded, browser request",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-png.png,Content > Files,,"width=1200, plain request",image/jpeg,1200x1607,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-png.png,Content > Files,,"width=1200, browser request",image/avif,1200x1607,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-webp.webp,Content > Files,,"as uploaded, plain request",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-webp.webp,Content > Files,,"as uploaded, browser request",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-webp.webp,Content > Files,,"width=1200, plain request",image/jpeg,1200x1607,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-webp.webp,Content > Files,,"width=1200, browser request",image/avif,1200x1607,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-test-c2pa.png,Content > Files,,"as uploaded, plain request",image/jpeg,1792x2400,trainedAlgorithmicMedia,trainedAlgorithmicMedia,no,no,yes,no
+upload,ai-tag-test-c2pa.png,Content > Files,,"as uploaded, browser request",image/avif,1792x2400,trainedAlgorithmicMedia,trainedAlgorithmicMedia,no,no,yes,no
+upload,ai-tag-test-c2pa.png,Content > Files,,"width=1200, plain request",image/jpeg,1200x1607,trainedAlgorithmicMedia,trainedAlgorithmicMedia,no,no,yes,no
+upload,ai-tag-test-c2pa.png,Content > Files,,"width=1200, browser request",image/avif,1200x1607,trainedAlgorithmicMedia,trainedAlgorithmicMedia,no,no,yes,no
+upload,tag-product-jpeg.jpg,Product media,,"store address, width=1946, browser",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-jpeg.jpg,Product media,,"store address, width=1946, plain",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-jpeg.jpg,Product media,,"file address, plain",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-jpeg.jpg,Product media,,"file address, browser",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-png.png,Product media,,"store address, width=1946, browser",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-png.png,Product media,,"store address, width=1946, plain",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-png.png,Product media,,"file address, plain",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-png.png,Product media,,"file address, browser",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-webp.webp,Product media,,"store address, width=1946, browser",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-webp.webp,Product media,,"store address, width=1946, plain",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-webp.webp,Product media,,"file address, plain",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,tag-product-webp.webp,Product media,,"file address, browser",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,yes,no,no,no
+upload,ai-tag-control-no-tag.jpg,Product media,,"file address, plain",image/jpeg,1529x2048,none,none,no,no,no,no
+upload,ai-tag-control-no-tag.jpg,Product media,,"file address, width=1200, browser",image/avif,1200x1607,none,none,no,no,no,no
+upload,ai-tag-composite-synthetic.jpg,Product media,,"file address, plain",image/jpeg,1529x2048,compositeSynthetic,compositeSynthetic,no,no,no,no
+upload,ai-tag-composite-synthetic.jpg,Product media,,"file address, width=1200, browser",image/avif,1200x1607,compositeSynthetic,compositeSynthetic,no,no,no,no
+upload,ai-tag-composite-trained.jpg,Product media,,"file address, plain",image/jpeg,1529x2048,compositeWithTrainedAlgorithmicMedia,compositeWithTrainedAlgorithmicMedia,no,no,no,no
+upload,ai-tag-composite-trained.jpg,Product media,,"file address, width=1200, browser",image/avif,1200x1607,compositeWithTrainedAlgorithmicMedia,compositeWithTrainedAlgorithmicMedia,no,no,no,no
+upload,ai-tag-c2pa-only.png,Product media,,"file address, plain",image/jpeg,1792x2400,none,none,no,no,yes,no
+upload,ai-tag-c2pa-only.png,Product media,,"file address, width=1200, browser",image/avif,1200x1607,none,none,no,no,yes,no
+editor,tag-product-jpeg.jpg,Product media,cropped to a square,"file address, plain",image/jpeg,1529x1529,trainedAlgorithmicMedia,none,,,,
+editor,tag-product-jpeg.jpg,Product media,cropped to a square,"store address, width=1946, browser",image/avif,1529x1529,trainedAlgorithmicMedia,none,,,,
+editor,tag-product-webp.webp,Product media,resized to 1200 px wide,"file address, plain",image/jpeg,1200x1607,trainedAlgorithmicMedia,none,,,,
+editor,tag-product-webp.webp,Product media,resized to 1200 px wide,"store address, width=1946, browser",image/avif,1200x1607,trainedAlgorithmicMedia,none,,,,
+editor,tag-product-png.png,Product media,cropped to 5:4,"file address, plain",image/jpeg,1529x1224,trainedAlgorithmicMedia,none,,,,
+editor,tag-product-png.png,Product media,cropped to 5:4,"store address, width=1946, browser",image/avif,1529x1224,trainedAlgorithmicMedia,none,,,,
+editor,tag-product-png.png,Product media,reverted to the original,"file address, plain",image/jpeg,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,,,,
+editor,tag-product-png.png,Product media,reverted to the original,"store address, width=1946, browser",image/avif,1529x2048,trainedAlgorithmicMedia,trainedAlgorithmicMedia,,,,
