@@ -1,6 +1,6 @@
 # AI model disclosure rules for fashion ads
 
-Two tables. The first lists the rules that ask for a label when an ad or image contains AI-generated people or AI-changed products: New York, Pennsylvania, California and the European Union. The second shows how Google, Meta, Amazon, TikTok and Zalando handle an AI label: as a setting in the ad account, on the picture, or inside the file. Every row links to the official page. After them comes our own test of what Shopify does to the mark inside the file.
+Two tables. The first lists the rules that ask for a label when an ad or image contains AI-generated people or AI-changed products: New York, Pennsylvania, California and the European Union. The second shows how Google, Meta, Amazon, TikTok and Zalando handle an AI label: as a setting, on the picture, or inside the file. Every row links to the official page. After them comes our own test of what Shopify does to the mark inside the file.
 
 Everything was last read on December 27, 2026. This is general information, not legal advice.
 
@@ -23,6 +23,7 @@ Four ad platforms now have their own setting that shows a label on the ad. Googl
 |---|---|---|
 | Google Shopping and Google Ads | Setting: Manage AI label, in [Merchant Center](https://support.google.com/merchants/answer/17231950) and [Google Ads](https://support.google.com/google-ads/answer/17140115). The label then shows on ads aimed at the EU, India, South Korea, Türkiye, Vietnam, California, New York and Pennsylvania. Your own AI label on the image is [allowed since July 2026](https://support.google.com/adspolicy/answer/17257106), on product images too. [Other added text](https://support.google.com/merchants/answer/12158684) still gets them disapproved. Google may also label an image itself in some cases, and says a label "might impact whether this content appears on some experiences". | [Required](https://support.google.com/merchants/answer/14743464) in product images made with generative AI, for example the IPTC DigitalSourceType value `trainedAlgorithmicMedia`. |
 | Facebook and Instagram ads | [Meta says](https://www.facebook.com/business/help/1010479435004531) you may be able to declare AI use in the European region, California, New York, India, Taiwan and South Korea. The label then shows next to Sponsored. Otherwise Meta adds its own when it detects AI, in most cases inside the ad's menu. | Meta looks for markers such as C2PA. [Since June 1, 2026](https://about.fb.com/news/2025/02/gen-ai-transparency-metas-ads-products/) that includes images made with other companies' AI tools. |
+| Facebook, Instagram and Threads posts | [Required](https://transparency.meta.com/en-gb/enforcement/taking-action/transparency-for-ai-generated-media/) for photorealistic images and video made or materially edited with AI. On Instagram, turn on ["Add AI label"](https://help.instagram.com/761121959519495) while you create the post. Once Meta notices a post without it, the post is no longer recommended to new people. Accounts that regularly feature an AI-generated person need [a label on the profile or Page](https://help.instagram.com/1555776438852001) as well. | Meta names C2PA and IPTC here. When it finds such metadata, it can add the label itself. |
 | Amazon ads | [Option](https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W) when you upload the asset: "Asset includes any AI-generated fictitious person or voice that a customer might think is a real person." Amazon then shows a disclosure in New York and California where it's required. Ads served by a third party need the disclosure in the creative. | Not mentioned on the page we read. |
 | Amazon listings | Amazon says it will add its own indicator where applicable. [Amazon staff](https://sellercentral.amazon.com/seller-forums/discussions/t/0149bdb3-2056-42ce-b0bb-9eef94e3d2b8) tell sellers to avoid text on main images. | [Required](https://sellercentral.amazon.com/seller-forums/discussions/t/aa0aee06-aff4-497a-a4b6-9b2ebe06f715) for photorealistic AI-generated people: the keyword `contains-synthetic-performer` in the XMP field `dc:subject`, added before upload. |
 | TikTok ads | Switch: ["This ad contains AI-generated content"](https://ads.tiktok.com/help/article/add-disclaimers-to-ads). Copying a campaign resets it. After you submit the ad, you can't change it without changing the image or video. It isn't for Spark ads. A clear caption, watermark or sticker of your own is [accepted too](https://ads.tiktok.com/help/article/tiktok-ads-policy-misleading-and-false-content). Ads with undisclosed AI content are rejected or restricted. | Not mentioned on the pages we read. |
@@ -36,13 +37,13 @@ The same data is in [channels.csv](channels.csv).
 
 ## Does Shopify keep the AI tag?
 
-We tested it on December 27, 2026, with a new store and no apps. 11 images went in, 7 of them as product photos, and we downloaded 36 copies.
+We tested it on December 27, 2026, with a new store and no apps. 11 files went in, 7 of them as product photos, and we downloaded 36 copies.
 
 | What was in the file | Still there after a normal upload |
 |---|---|
 | IPTC DigitalSourceType, the tag Google requires | 32 of 32 copies |
 | `contains-synthetic-performer`, the keyword Amazon requires | 0 of 24 |
-| C2PA record, which Meta looks for | 0 of 6 |
+| C2PA record, which Meta looks for in ads | 0 of 6 |
 
 Then we cropped two product photos and resized one in Shopify's own media editor. The IPTC tag was gone from all three, in 6 of 6 copies. After "Revert to original" on one of them it was back.
 
